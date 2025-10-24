@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block title %}Login - FastAPI Dashboard{% endblock %}
+
+{% block content %}
+<!-- Login Page Content -->
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card shadow">
+            <div class="card-body p-5">
+                <!-- Login Form Heading -->
+                <h2 class="card-title text-center mb-4">Login</h2>
+                
+                <!-- Error Message Display -->
+                {% if error %}
+                <div class="alert alert-danger" role="alert">
+                    {{ error }}
+                </div>
+                {% endif %}
+                
+                <!-- Login Form -->
+                <form method="POST" action="/login">
+                    <!-- Username Field -->
+                    <div class="mb-3">
+                        <label for="username" class="form-label">Username</label>
+                        <input 
+                            type="text" 
+                            class="form-control" 
+                            id="username" 
+                            name="username" 
+                            required 
+                            autofocus
+                            placeholder="Enter your username"
+                        >
+                    </div>
+                    
+                    <!-- Password Field -->
+                    <div class="mb-4">
+                        <label for="password" class="form-label">Password</label>
+                        <input 
+                            type="password" 
+                            class="form-control" 
+                            id="password" 
+                            name="password" 
+                            required
+                            placeholder="Enter your password"
+                        >
+                    </div>
+                    
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-primary w-100 mb-3">
+                        Login
+                    </button>
+                    
+                    <!-- Info Text -->
+                    <div class="text-center">
+                        <small class="text-muted">
+                            Demo credentials: admin/password or user/password123
+                        </small>
+                    </div>
+                </form>
+                
+                <!-- Signup Link -->
+                <div class="mt-4 text-center">
+                    <p class="mb-2">
+                        Don't have an account? 
+                        <a href="/signup" class="text-decoration-none">Sign up here</a>
+                    </p>
+                    <a href="/" class="text-decoration-none">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

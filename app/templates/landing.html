@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Welcome - FastAPI Dashboard{% endblock %}
+
+{% block content %}
+<!-- Landing Page Content -->
+<div class="landing-container">
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            <!-- Welcome Heading -->
+            <h1 class="display-4 mb-4">Welcome to FastAPI Dashboard</h1>
+            <p class="lead mb-5">
+                A modern web application built with FastAPI, featuring authentication and user dashboard functionality.
+            </p>
+            
+            <!-- Action Buttons -->
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <a href="/login" class="btn btn-primary btn-lg login-btn">
+                    Login
+                </a>
+                <a href="/signup" class="btn btn-outline-primary btn-lg">
+                    Sign Up
+                </a>
+            </div>
+            
+            <!-- Additional Information -->
+            <div class="mt-5">
+                <h3 class="mb-3">Features</h3>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="feature-card">
+                            <h5>🔐 Secure Authentication</h5>
+                            <p>Login with username and password</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="feature-card">
+                            <h5>📊 User Dashboard</h5>
+                            <p>Personalized dashboard for each user</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="feature-card">
+                            <h5>⚡ Fast & Modern</h5>
+                            <p>Built with FastAPI and Jinja2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

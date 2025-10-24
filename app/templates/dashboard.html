@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - FastAPI Dashboard{% endblock %}
+
+{% block content %}
+<!-- Dashboard Page Content -->
+<div class="dashboard-container">
+    <!-- Welcome Message -->
+    <div class="alert alert-success" role="alert">
+        <h4 class="alert-heading">Welcome, {{ username }}!</h4>
+        <p>You have successfully logged in to your dashboard.</p>
+    </div>
+    
+    <!-- Dashboard Widgets Row -->
+    <div class="row mb-4">
+        <!-- Widget 1: Analytics Placeholder -->
+        <div class="col-md-4 mb-4">
+            <div class="card widget-card">
+                <div class="card-body">
+                    <h5 class="card-title">📈 Analytics</h5>
+                    <p class="card-text text-muted">
+                        This section can display user analytics, statistics, or performance metrics.
+                    </p>
+                    <div class="widget-placeholder">
+                        <p class="text-center text-muted">Widget content here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Widget 2: Activity Placeholder -->
+        <div class="col-md-4 mb-4">
+            <div class="card widget-card">
+                <div class="card-body">
+                    <h5 class="card-title">📋 Recent Activity</h5>
+                    <p class="card-text text-muted">
+                        Show recent user activities, notifications, or events.
+                    </p>
+                    <div class="widget-placeholder">
+                        <p class="text-center text-muted">Widget content here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Widget 3: Settings Placeholder -->
+        <div class="col-md-4 mb-4">
+            <div class="card widget-card">
+                <div class="card-body">
+                    <h5 class="card-title">⚙️ Quick Settings</h5>
+                    <p class="card-text text-muted">
+                        User preferences, account settings, or configuration options.
+                    </p>
+                    <div class="widget-placeholder">
+                        <p class="text-center text-muted">Widget content here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Additional Widget Row -->
+    <div class="row mb-4">
+        <!-- Widget 4: Data Table Placeholder -->
+        <div class="col-md-8 mb-4">
+            <div class="card widget-card">
+                <div class="card-body">
+                    <h5 class="card-title">📊 Data Table</h5>
+                    <p class="card-text text-muted">
+                        Display data in a table format (users, orders, transactions, etc.).
+                    </p>
+                    <div class="widget-placeholder">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Sample Item</td>
+                                    <td><span class="badge bg-success">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>Sample Item</td>
+                                    <td><span class="badge bg-warning">Pending</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Widget 5: Stats Placeholder -->
+        <div class="col-md-4 mb-4">
+            <div class="card widget-card">
+                <div class="card-body">
+                    <h5 class="card-title">📊 Statistics</h5>
+                    <p class="card-text text-muted">
+                        Key performance indicators or summary statistics.
+                    </p>
+                    <div class="widget-placeholder">
+                        <div class="text-center mb-3">
+                            <h3 class="text-primary">1,234</h3>
+                            <p class="text-muted mb-0">Total Items</p>
+                        </div>
+                        <div class="text-center mb-3">
+                            <h3 class="text-success">56</h3>
+                            <p class="text-muted mb-0">Active Users</p>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-info">89%</h3>
+                            <p class="text-muted mb-0">Success Rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Action Buttons -->
+    <div class="text-center">
+        <a href="/logout" class="btn btn-outline-danger">
+            Logout
+        </a>
+    </div>
+</div>
+{% endblock %}
+

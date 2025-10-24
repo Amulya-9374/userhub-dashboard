@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+
+{% block title %}Sign Up - FastAPI Dashboard{% endblock %}
+
+{% block content %}
+<!-- Signup Page Content -->
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-body p-5">
+                <!-- Signup Form Heading -->
+                <h2 class="card-title text-center mb-4">Create Account</h2>
+                
+                <!-- Error Message Display -->
+                {% if error %}
+                <div class="alert alert-danger" role="alert">
+                    <strong>Error:</strong> {{ error }}
+                </div>
+                {% endif %}
+                
+                <!-- Signup Form -->
+                <form method="POST" action="/signup">
+                    <!-- First Name Field -->
+                    <div class="mb-3">
+                        <label for="first_name" class="form-label">First Name</label>
+                        <input 
+                            type="text" 
+                            class="form-control" 
+                            id="first_name" 
+                            name="first_name" 
+                            required 
+                            autofocus
+                            placeholder="Enter your first name"
+                        >
+                    </div>
+                    
+                    <!-- Last Name Field -->
+                    <div class="mb-3">
+                        <label for="last_name" class="form-label">Last Name</label>
+                        <input 
+                            type="text" 
+                            class="form-control" 
+                            id="last_name" 
+                            name="last_name" 
+                            required
+                            placeholder="Enter your last name"
+                        >
+                    </div>
+                    
+                    <!-- Email Field -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input 
+                            type="email" 
+                            class="form-control" 
+                            id="email" 
+                            name="email" 
+                            required
+                            placeholder="Enter your email"
+                        >
+                    </div>
+                    
+                    <!-- Mobile Field -->
+                    <div class="mb-3">
+                        <label for="mobile" class="form-label">Mobile Number</label>
+                        <input 
+                            type="tel" 
+                            class="form-control" 
+                            id="mobile" 
+                            name="mobile" 
+                            required
+                            placeholder="Enter your mobile number"
+                        >
+                    </div>
+                    
+                    <!-- Marital Status Field -->
+                    <div class="mb-3">
+                        <label for="marital_status" class="form-label">Marital Status</label>
+                        <select 
+                            class="form-select" 
+                            id="marital_status" 
+                            name="marital_status" 
+                            required
+                        >
+                            <option value="" selected disabled>Select marital status</option>
+                            <option value="Single">Single</option>
+                            <option value="Married">Married</option>
+                            <option value="Divorced">Divorced</option>
+                            <option value="Widowed">Widowed</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Password Field -->
+                    <div class="mb-4">
+                        <label for="password" class="form-label">Password</label>
+                        <input 
+                            type="password" 
+                            class="form-control" 
+                            id="password" 
+                            name="password" 
+                            required
+                            placeholder="Enter a password (min. 6 characters)"
+                            minlength="6"
+                        >
+                        <small class="form-text text-muted">
+                            Password must be at least 6 characters long.
+                        </small>
+                    </div>
+                    
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-primary w-100 mb-3">
+                        Sign Up
+                    </button>
+                    
+                    <!-- Already have account link -->
+                    <div class="text-center">
+                        <p class="mb-0">
+                            Already have an account? 
+                            <a href="/login" class="text-decoration-none">Login here</a>
+                        </p>
+                    </div>
+                </form>
+                
+                <!-- Back to Landing Link -->
+                <div class="mt-4 text-center">
+                    <a href="/" class="text-decoration-none">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
